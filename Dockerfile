@@ -1,4 +1,4 @@
-FROM jetbrains/intellij-http-client:263.8311.100
+FROM jetbrains/intellij-http-client:263.8311.190
 
 RUN apk add --no-cache bash
 
